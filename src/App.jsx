@@ -1,6 +1,6 @@
 import React from 'react'
 import Sidebar from './components/sidebar/Sidebar'
-import Main from './components/Main/main'
+import Main from './components/Main/Main'
 
 
 const App = () => {
